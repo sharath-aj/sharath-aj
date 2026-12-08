@@ -1,5 +1,5 @@
 # 💫 About Me:
-         ⚡ A Little About Me<br><br>☕ Usually found with a cup of coffee and something to work on.<br><br>🧩 I enjoy solving problems and figuring things out.<br><br>🌱 Learning something new and improving with every step.<br><br>🔥 Always trying to build something useful and get better at what I do.<br><br>📖 Just getting started, with a lot more to learn and explore.
+         ⚡ A Little About Me ☕ Usually found with a cup of coffee and something to work on.🧩 I enjoy solving problems and figuring things out.🌱 Learning something new and improving with every step.🔥 Always trying to build something useful and get better at what I do.📖 Just getting started, with a lot more to learn and explore.
 
 
 ## 🌐 Socials:
